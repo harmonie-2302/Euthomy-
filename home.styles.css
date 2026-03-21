@@ -1,0 +1,1169 @@
+:root{
+    --primary-color: #0056ff;
+    --primary-color2: #ffffff;
+    --primary-color3: #dbeafe;
+    --special-color1: #f9fafb;
+    --primary-hover-color: #1d4ed8;
+    --footer-color:  #111827;
+    --footer-color-text: #99a1af;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Playwrite CU Guides", cursive;
+    scroll-behavior: smooth;
+}
+
+html{
+    scroll-behavior: smooth !important;
+}
+
+#main-header{
+    height: 70px;
+    z-index: 9999;
+    width: auto;
+    background-color: var(--primary-color2);
+    align-content: center;
+
+}
+
+.head-container{
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 10px;
+    padding-inline: 80px;
+    z-index: 999;
+    border-bottom: 1px solid var(--footer-color); 
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.logo{
+    display: flex;
+    flex-direction: column;
+    font-weight: bolder;
+}
+
+.logo-main{
+    font-size: 25px;
+}
+
+.logo-sub{
+    color: var(--primary-color);
+}
+
+.contact-link{
+    background-color: var(--primary-color);
+    color: var(--primary-color2);
+    padding-block: 10px;
+    padding-inline: 25px;
+    border-radius: 25px;
+}
+
+nav a{
+    text-decoration: none;
+    padding: 19px;
+    font-size: 17px;
+    color: var(--footer-color);
+    align-items: centerd;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+
+.main-section1{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: auto;
+    align-items: center;
+    padding: 80px;
+    justify-content: space-between;
+}
+
+.main-section1-text1{
+    font-size: 12px;
+    font-weight: 100;
+    background-color: var(--primary-color3);
+    color: var(--primary-color);
+    width: fit-content;
+    padding: 9px 10px;
+    border-radius: 15px;
+}
+
+.main-section1-text2{
+    margin-block: 20px 0px;
+    font-size: 70px;
+    letter-spacing: 1px;
+    font-weight: bolder;
+    color: var(--footer-color);
+}
+
+.main-section1-text3{
+    width: auto;
+    font-weight: 100;
+    font-size: 20px;
+    margin-block: 32px 0px;
+}
+
+.btn-svg{
+    vertical-align: middle;
+    transition: transform 0.3s ease;
+}
+
+.main-section1-btn:hover .btn-svg{
+    transform: translateX(6px);
+}
+
+.main-section1-btn{
+    padding: 20px 32px;
+    border: none;
+    border-radius: 35px;
+    font-weight: 100;
+    font-family: inherit;
+    font-size: 15px;
+    margin-block: 50px 0px;
+    background-color: var(--primary-color);
+    color: var(--primary-color2);
+    position: relative; /* Bring to a new stacking layer */
+    z-index: 10; 
+}
+
+.main-section1-btn:hover{
+    background-color: var(--primary-hover-color);
+}
+
+#main-section1-btn2{
+    background-color: var(--primary-color2);
+    color: var(--footer-color);
+    border: 2px solid var(--footer-color);
+    margin-inline: 12px 0px;
+}
+
+#main-section1-btn2:hover{
+    background-color: var(--footer-color);
+    color: var(--primary-color2);
+}
+
+.office-info-status{
+    display: flex;
+    flex-direction: row;
+    margin-block: 40px 0px;
+}
+
+.office-info-status :first-child{
+    margin-inline: 0px 67px;
+}
+
+.office-info-status-text{
+    font-size: 15px;
+    font-weight: 400;
+}
+
+
+.exp-text{
+    color: var(--primary-color);
+    font-weight: bolder;
+}
+
+.office-info{
+    width: 584px;
+    height: 600px;
+}
+
+.office-setup{
+    width: auto;
+    height: 600px;
+    background-image: url(assets/Euthomy-Office\ .png);
+    background-position: center;
+    background-size: cover;
+    border-radius: 25px;   
+}
+
+.award{
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
+    justify-content: space-around;
+    position: sticky;
+    background-color: var(--primary-color2);
+    width: 260px;
+    height: fit-content;
+    padding: 24px;
+    margin: -160px 0px 30px 107%;
+    border-radius: 20px;
+    font-weight: 100;
+}
+
+.main-section1 svg{
+    width: 40px;
+    vertical-align: middle;
+}
+
+.award-design{
+    font-weight: 600;
+    font-size: 16px;
+}
+
+#award-agency{
+    font-weight: 100;
+}
+/* SECTION 1 ENDS HERE*/
+
+.main-section2{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: auto;
+    height: fit-content;
+    align-items: center;
+    padding: 100px 80px;
+    justify-content: space-around;
+    background-color: var(--special-color1)
+}
+
+.office-setup2{
+    width: 100%;
+    height: 570.9px;
+    background-image: url(assets/Euthomy-Cooperative\ photo.jpg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 25px;   
+    margin-block: 30px 10px;
+}
+
+.office-info2{
+    width: 100%;
+    height: 650px;
+}
+
+.years-exp{
+    position: sticky;
+    background-color: var(--primary-color);
+    color: var(--primary-color2);
+    font-weight: 200;
+    font-size: 13px;
+    width: 350.991px;
+    height: 210.991px;
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+    align-content: center;
+    margin: 0px 0px -425px -200px;
+}
+
+.years{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.main-section2-text2{
+    font-size: 16px;
+    font-weight: 100;
+    background-color: var(--primary-color3);
+    color: var(--primary-color);
+    width: fit-content;
+    padding: 10px 15px;
+    border-radius: 15px;
+    margin-block: -29px 10px;
+}
+
+.main-section2-text3{
+    font-size: 45px;
+    margin-block: 9px 0px;
+    line-height: 55px;
+    color: var(--footer-color);
+    margin-block: 0px 30px;
+}
+
+.main-section2-text4, .main-section2-text5{
+    font-size: 17px;
+    margin-block: 25px;
+    color: var(--footer-color);
+    font-weight: 100;
+    line-height: 29px;
+}
+
+.min-legacy{
+    display: flex;
+    gap: 12px;
+}
+
+#euthomy-legacy{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    width: auto;
+    height: 200px;
+    margin-block: 50px 0px;
+}
+
+.min-legacy svg{
+    background-color: #e0e7ff;
+    color: var(--primary-color);
+    border-radius: 10px;
+    width: 48px;
+    height: 48px;
+    padding: 10px;
+}
+
+.min-legacy div{
+    width: 209px;
+    height: 75px;
+}
+
+.min-legacy p{
+    margin-block: 10px 0px;
+}
+/* SECTION 2 ENDS HERE */
+
+.main-section3{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: auto;
+    height: fit-content;
+    align-items: center;
+    padding: 109px 80px 96px 80px;
+}
+
+.our-service{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-block: 0px 35px;
+    width: auto;
+}
+
+.our-service p{
+    font-size: 19px;
+    margin-block: -15px 0px;
+}
+
+.main-section3-text3{
+    font-size: 15px;
+    font-weight: 100;
+    background-color: var(--primary-color3);
+    color: var(--primary-color);
+    width: fit-content;
+    padding: 12px 20px;
+    border-radius: 15px;
+    margin-block: 0px 15px;
+}
+
+.our-service-div-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    width: auto;
+}
+
+.our-service-div svg{
+    background-color: var(--primary-color3);
+    color: var(--primary-color);
+    width: 57px;
+    height: 57px;
+    padding: 10px;
+    border-radius: 13px;
+    margin-block: 0px 20px;
+    transition: transform 0.10s ease;
+}
+
+
+.our-service-div h3{
+    margin-block: 0px 16px;
+}
+
+#uiux-svg2{
+    background-color: #f3e8ff;
+    color: #9810fa;
+}
+#uiux-svg3{
+    background-color: #dcfce7;
+    color: #00a63e;
+}
+#uiux-svg4{
+    background-color: #ffedd4;
+    color: #f54a00;
+}
+#uiux-svg5{
+    background-color: #fce7f3;
+    color: #e60076;
+}
+#uiux-svg6{
+    background-color: #e0e7ff;
+    color: #4f39f6;
+}
+.our-service-div{
+    width: 309px;
+    height: 270px;
+    border: 1px solid #ebe6e7;
+    padding: 32px;
+    border-radius: 20px;
+}
+
+.our-service-div:hover{
+    border: 1px solid #8ec5ff;
+    transition-duration: 300ms;
+    box-shadow: 0px 9px 20px rgba(0, 0, 0, 0.128);
+}
+
+.our-service-div:hover svg{
+    transform: scale(1.1);
+}
+
+/* SECTION 3 ENDS HERE */
+
+
+.main-section4{
+    width: auto;
+    height: fit-content;
+    align-content: center;
+    padding: 50px 80px 96px 80px;
+    justify-items: center;
+}
+
+.section4-img-container{
+    display: grid;
+    grid-template-columns: repeat(1, 1fr 1fr);
+    gap: 35px;
+    width: fit-content;
+    margin-block: 64px 0px;
+}
+
+.section4-img-container div{
+    width: auto;
+    height: fit-content;
+    display: block;
+    margin: 0 auto;
+}
+
+/* NOT IN USE PLEASE IGNORE */
+/* .section4-img-container span{
+    margin-block: -600px 0px;
+    position: sticky;
+} */
+
+.section4-img-text{
+    padding: 24px;
+    color: var(--footer-color);
+    /* border: 1px solid #1d4ed8; */
+    line-height: 30px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    box-shadow: 0px 9px 20px rgba(0, 0, 0, 0.128);
+}
+
+.section4-img-text span{
+    color: var(--primary-color);
+    font-size: 14px;
+    font-weight: 100;
+}
+
+.all-section-img-hover{
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+/* SECTION 4 IMG 1 STARTS HERE */
+
+#section4-img1{
+    width: 500px;
+    height: 320px;
+    background-image: url(assets/Euthomy-work-setup.jpg);
+    background-position: center;
+    background-size: cover;
+    align-content: end;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+#section4-img1::before{
+    content: ""; /* 🔑 REQUIRED */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.308);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.all-section-img-hover:hover #section4-img1::before{
+    opacity: 1;
+}
+
+#overlay-img1{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: auto;
+    height: fit-content;
+    color: var(--special-color1);
+    padding: 20px 44px 34px 44px;
+    align-items: center;
+    transition: all 0.4s ease;
+    /* background: rgba(0,0,0,0.5); 👈 dark layer  */
+    opacity: 0;
+}
+
+#overlay-img1 div{
+    margin: 0px;
+    line-height: 30px;
+}
+
+#overlay-img1 h3{
+    font-size: 24px;
+}
+
+.svg-react{
+    background-color: var(--special-color1);
+    color: var(--footer-color);
+    width: 43px;
+    height: 43px;
+    padding: 12px;
+    border-radius: 20px;
+}
+
+.svg-react:hover{
+    background-color: var(--primary-color);
+    color: var(--primary-color2);
+}
+
+/* SECTION 4 IMG 2 STARTS HERE */
+
+#section4-img2{
+    width: 500px;
+    height: 320px;
+    background-image: url(assets/Euthomy-Office\ .png);
+    background-position: center;
+    background-size: cover;
+    align-content: end;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+#section4-img2::before{
+    content: ""; /* 🔑 REQUIRED */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.308);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.all-section-img-hover:hover #section4-img2::before{
+    opacity: 1;
+}
+
+#overlay-img2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: auto;
+    height: fit-content;
+    color: var(--special-color1);
+    padding: 20px 44px 34px 44px;
+    align-items: center;
+    transition: all 0.4s ease;
+    /* background: rgba(0,0,0,0.5); 👈 dark layer  */
+    opacity: 0;
+}
+
+#overlay-img2 div{
+    margin: 0px;
+    line-height: 30px;
+}
+
+#overlay-img2 h3{
+    font-size: 24px;
+}
+
+/* SECTION 4 IMG 3 STARTS HERE */
+
+#section4-img3{
+    width: 500px;
+    height: 320px;
+    background-image: url(assets/Euthomy-Office\ .png);
+    background-position: center;
+    background-size: cover;
+    align-content: end;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+#section4-img3::before{
+    content: ""; /* 🔑 REQUIRED */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.308);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.all-section-img-hover:hover #section4-img3::before{
+    opacity: 1;
+}
+
+#overlay-img3{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: auto;
+    height: fit-content;
+    color: var(--special-color1);
+    padding: 20px 44px 34px 44px;
+    align-items: center;
+    transition: all 0.4s ease;
+    /* background: rgba(0,0,0,0.5); 👈 dark layer  */
+    opacity: 0;
+}
+
+#overlay-img3 div{
+    margin: 0px;
+    line-height: 30px;
+}
+
+#overlay-img3 h3{
+    font-size: 24px;
+}
+
+
+/* SECTION 4 IMG 4 STARTS HERE */
+
+
+#section4-img4{
+    position: relative;
+    width: 500px;
+    height: 320px;
+    background-image: url(assets/Euthomy-Cooperative\ photo.jpg);
+    background-position: center;
+    background-size: cover;
+    align-content: end;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    transition: transform 0.3s ease;
+}
+
+#section4-img4::before{
+    content: ""; /* 🔑 REQUIRED */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.308);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.all-section-img-hover:hover #section4-img4::before{
+    opacity: 1;
+}
+
+#overlay-img4{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: auto;
+    height: fit-content;
+    color: var(--special-color1);
+    padding: 20px 44px 34px 44px;
+    align-items: center;
+    transition: all 0.4s ease;
+    /* background: rgba(0,0,0,0.5); 👈 dark layer  */
+    opacity: 0;
+}
+
+#overlay-img4 div{
+    margin: 0px;
+    line-height: 30px;
+}
+
+#overlay-img4 h3{
+    font-size: 24px;
+    
+}
+
+
+/* HOVER EFFECT FOR SECTION4-IMG-CONTAINERS */
+
+/* HOVER EFFECT FOR SECTION 4 IMG 2  */
+.all-section-img-hover:hover #overlay-img1{
+    transform: scale(1.0);
+    color: var(--primary-color2);
+    opacity: 1;
+}
+
+.all-section-img-hover:hover #section4-img1{
+  transform: scale(1.1); /* zoom inside */
+}
+
+/* HOVER EFFECT FOR SECTION 4 IMG 2  */
+.all-section-img-hover:hover #overlay-img2{
+    transform: scale(1.0);
+    color: var(--primary-color2);
+    opacity: 1;
+}
+
+.all-section-img-hover:hover #section4-img2{
+  transform: scale(1.1); /* zoom inside */
+}
+
+/* HOVER EFFECT FOR SECTION 4 IMG 3  */
+.all-section-img-hover:hover #overlay-img3{
+    transform: scale(1.0);
+    color: var(--primary-color2);
+    opacity: 1;
+}
+
+.all-section-img-hover:hover #section4-img3{
+  transform: scale(1.1); /* zoom inside */
+}
+
+/* HOVER EFFECT FOR SECTION 4 IMG 4  */
+
+.all-section-img-hover:hover #overlay-img4{
+    transform: scale(1.0);
+    color: var(--primary-color2);
+    opacity: 1;
+}
+
+.all-section-img-hover:hover #section4-img4{
+  transform: scale(1.1); /* zoom inside */
+}
+
+/* SECTION 5 STARTS HERE */
+
+.main-section5{
+    width: auto;
+    height: fit-content;
+    align-content: center;
+    padding: 86px 80px 96px 80px;
+    justify-items: center;
+    background-color: var(--special-color1);
+}
+
+.main-section5-jr{
+    justify-items: center;
+}
+
+.main-section5-text{
+    color: var(--footer-color);
+    font-size: 19px;
+    text-align: center;
+}
+
+.client-input-container{
+    display: flex;
+    gap: 29px;
+    align-items: center;
+    justify-content: center;
+    margin-block: 45px 0px;
+}
+
+.satisfied-clients{
+    width: 312.1px;
+    height: 352.852px;
+    /* border: 1px solid blue; */
+    border-radius: 15px;
+    padding: 32px;
+    background-color: var(--primary-color2);
+
+}
+
+.satisfied-clients:hover{
+    transition-duration: 400ms;
+    box-shadow: 0px 9px 20px rgba(0, 0, 0, 0.128);
+}
+
+.client-svg{
+    margin-block: 0px 24px;
+}
+
+.satisfied-clients p{
+    margin-block: 0px 24px;
+    font-size: 15.19px;
+    font-weight: 100;
+    color: var(--footer-color);
+    line-height: 25px;
+}
+
+.client-content{
+    display: flex;
+    flex-direction: row;
+    justify-items: space-between;
+    gap: 20px;
+}
+
+.client-name{
+    background-color: var(--primary-color);
+    color: var(--primary-color2);
+    width: 47.98px;
+    height: 47.98px;
+    border-radius: 25px;
+    text-align: center;
+    align-content: center;
+    font-weight: 800;
+}
+
+.client-id{
+    align-content: center;
+    width: auto;
+    font-size: 13px;
+}
+
+.client-id h3{
+    font-size: 17px;
+    line-height: 30px;
+}
+
+.client-id span{
+    line-height: 19px;
+    color: var(--footer-color)
+}
+
+
+/* SECTION 6 STARTS HERE */
+
+.main-section6{
+    width: auto;
+    height: fit-content;
+    align-content: center;
+    padding: 86px 80px 96px 80px;
+    justify-items: center;
+    background-color: var(--primary-color2);
+}
+
+.main-section6-jr{
+    justify-items: center;
+}
+
+.contact-info-container{
+    width: auto;
+    height: fit-content;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 70px;
+    margin-block: 64px 0px;
+}
+
+.contact-info{
+    width: 499.22px;
+    height: 630px;
+    /* border: 1px solid blue; */
+}
+
+.contact-info h3{
+    color: var(--footer-color);
+    font-size: 24px;
+    font-weight: 700;
+    margin-block: 0px 24px;
+}
+
+.contact-info p{
+    color: var(--footer-color);
+    margin-block: 0px 32px;
+    font-weight: 100;
+    font-size: 17px;
+}
+
+.contact-info-jr{
+    display: flex;
+    width: auto;
+    gap: 30px;
+    margin-block: 0px 30px;
+    /* justify-content: space-between; */
+}
+
+.contact-info-jr svg{
+    background-color: #dbeafe;
+    width: 48px;
+    height: 48px;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.contact-info-jr h4{
+    color: var(--footer-color);
+    margin-block: 0px 3px;
+}
+
+.working-details{
+    width: auto;
+    height: 200px;
+    padding: 32px;
+    border-radius: 15px;
+    margin-block: 40px 0px;
+    background-color: var(--primary-color);
+}
+
+.working-details h3{
+    font-size: 20px;
+    margin-block: 0px 16px;
+    color: var(--primary-color2);
+}
+
+.working-details p{
+    margin: 0px;
+    font-size: 15px;
+    color: var(--primary-color2);
+}
+
+.working-details div{
+    display: flex;
+    justify-content: space-between;
+    margin-block: 0px 15px;
+}
+
+#special-contact-info{
+    padding: 32px;
+    background-color: var(--special-color1);
+    border-radius: 23px;
+    border: none;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.128);
+}
+
+/* CONTACT-INFO FORM FILL CONTAINER */
+.form-container {
+    max-width: 500px;
+    color: var(--footer-color);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ebe6e7;
+    border-radius: 8px; /* Rounded corners */
+    background-color: var(--special-color1);
+    font-family: inherit;
+}
+
+textarea:focus{
+    border: 2px solid var(--primary-color);
+    outline: none;
+}
+
+input:focus{
+    border: 2px solid var(--primary-color);
+    outline: none;
+}
+
+#message{
+    width: 100%;
+    height: 189px;
+}
+
+.submit-btn {
+    width: 100%;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* SUBMIT-BTN HOVER  */
+
+.submit-btn svg{
+    vertical-align: middle;
+    transition: transform 0.3s ease;
+}
+
+.submit-btn:hover{
+    background-color: var(--primary-hover-color);
+}
+
+.submit-btn:hover svg{
+    transform: translateX(6px);
+}
+
+/* FOOTER SECTION STARTS HERE */
+
+footer{
+    width: auto;
+    height: 409px;
+    background-color: var(--footer-color);
+    padding: 48px 80px 40px 80px;
+}
+
+.footer-div-container{
+    border-bottom: 1px solid #ebe6e722;;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-jr{
+    width: 280px;
+    height: 226px;
+    margin-block: 0px 32px;
+}
+
+.euthomy-page{
+    color: var(--primary-color2);
+    text-decoration: none;
+    font-size: 25px;
+}
+
+.footer-jr p{
+    color: var(--footer-color-text);
+    font-size: 15px;
+    margin-block: 0px 24px;
+}
+
+.footer-jr h3{
+    margin-block: 0px 24px;
+}
+
+.footer-social-icons a{
+    text-decoration: none;
+    width: auto;
+    height: fit-content;
+}
+
+.footer-social-icons svg{
+   color: var(--primary-color2);
+   background-color: rgba(119, 136, 153, 0.288);
+   width: 35px;
+   height: fit-content;
+   padding: 8px;
+   border-radius: 70px;
+   margin-inline: 0px 14px;
+   vertical-align: middle;
+  transition-duration: 100ms;
+}
+
+.footer-social-icons svg:hover{
+    background-color: var(--primary-color);
+}
+
+/* FOOTER LINKS  */
+.footer-links h3{
+    color: var(--primary-color2);
+    font-size: 18px;
+    margin-block: 0px 24px;
+}
+
+.footer-links li{
+    margin-block: 0px 16px;
+}
+
+.footer-links ul{
+    list-style: none;
+    font-size: 14px;
+}
+
+.footer-links a{
+    text-decoration: none;
+    color: var(--footer-color-text);
+}
+
+.footer-links a:hover{
+    color: var(--primary-color2);
+    transition-duration: 200ms;
+}
+
+.lets-hear{
+    color: var(--primary-color2);
+    background-color: #1e2939;
+    height: 42px;
+    border: 1px solid #ebe6e722;
+    border-radius: 12px;
+}
+
+.submit-btn-sub{
+    width: 100%;
+    background-color: var(--primary-color);
+    color: white;
+    margin-block: 8px 0px;
+    padding: 9px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.submit-btn-sub:hover{
+    background-color: var(--primary-hover-color);
+    transition-duration: 100ms;
+}
+
+.all-right{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 32px 0px;
+}
+
+.all-right p{
+    color: var(--footer-color-text);
+    font-size: 15px;
+}
+
+.all-right-jr ul{
+    display: flex;
+    align-content: center;
+    list-style:  none;
+}
+
+.all-right-jr a{
+    margin-inline: 12px 0px;
+    text-decoration: none;
+    color: var(--footer-color-text);
+    font-size: 15px;
+}
+
+.all-right-jr a:hover{
+    color: var(--primary-color2);
+}
